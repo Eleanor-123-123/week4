@@ -1,0 +1,347 @@
+{
+  "clear": {
+    "image": "road_clear",
+    "shape": [
+      480,
+      640,
+      3
+    ],
+    "dtype": "uint8",
+    "channels": {
+      "L_mean": 102.6713671875,
+      "L_p95": 228.0,
+      "S_mean": 38.5073828125
+    },
+    "absolute_L_gt200_pixels": 83251,
+    "ridge_mask_pixels": 16301,
+    "ridge_radius_selected_px": 30,
+    "ridge_scan": {
+      "10": {
+        "radius_px": 10,
+        "threshold": 30,
+        "positive_pixels_total": 10277,
+        "positive_pixels_road_roi": 3725,
+        "road_roi_positive_ratio": 0.030314127604166668,
+        "road_roi_p95_response": 17.0,
+        "road_roi_max_response": 218
+      },
+      "30": {
+        "radius_px": 30,
+        "threshold": 30,
+        "positive_pixels_total": 16301,
+        "positive_pixels_road_roi": 8380,
+        "road_roi_positive_ratio": 0.06819661458333333,
+        "road_roi_p95_response": 45.0,
+        "road_roi_max_response": 210
+      },
+      "50": {
+        "radius_px": 50,
+        "threshold": 30,
+        "positive_pixels_total": 22293,
+        "positive_pixels_road_roi": 13122,
+        "road_roi_positive_ratio": 0.106787109375,
+        "road_roi_p95_response": 61.0,
+        "road_roi_max_response": 202
+      }
+    },
+    "uint8_subtraction": {
+      "positive_pixels": 257665,
+      "max": 255,
+      "underflow_wrapped_pixels": 149457
+    },
+    "int16_subtraction": {
+      "positive_pixels": 65993,
+      "negative_pixels": 191672,
+      "min": -244,
+      "max": 241
+    }
+  },
+  "shadow": {
+    "image": "road_shadow",
+    "shape": [
+      480,
+      640,
+      3
+    ],
+    "dtype": "uint8",
+    "channels": {
+      "L_mean": 79.37387044270834,
+      "L_p95": 213.0,
+      "S_mean": 53.544352213541664
+    },
+    "absolute_L_gt200_pixels": 44412,
+    "ridge_mask_pixels": 13418,
+    "ridge_radius_selected_px": 30,
+    "ridge_scan": {
+      "10": {
+        "radius_px": 10,
+        "threshold": 30,
+        "positive_pixels_total": 10385,
+        "positive_pixels_road_roi": 4328,
+        "road_roi_positive_ratio": 0.03522135416666667,
+        "road_roi_p95_response": 18.0,
+        "road_roi_max_response": 221
+      },
+      "30": {
+        "radius_px": 30,
+        "threshold": 30,
+        "positive_pixels_total": 13418,
+        "positive_pixels_road_roi": 6165,
+        "road_roi_positive_ratio": 0.0501708984375,
+        "road_roi_p95_response": 30.0,
+        "road_roi_max_response": 222
+      },
+      "50": {
+        "radius_px": 50,
+        "threshold": 30,
+        "positive_pixels_total": 14224,
+        "positive_pixels_road_roi": 6848,
+        "road_roi_positive_ratio": 0.05572916666666667,
+        "road_roi_p95_response": 34.0,
+        "road_roi_max_response": 219
+      }
+    },
+    "uint8_subtraction": {
+      "positive_pixels": 270405,
+      "max": 255,
+      "underflow_wrapped_pixels": 172937
+    },
+    "int16_subtraction": {
+      "positive_pixels": 61450,
+      "negative_pixels": 208955,
+      "min": -250,
+      "max": 244
+    }
+  },
+  "geometry": {
+    "source_points": [
+      [
+        280.0,
+        372.0
+      ],
+      [
+        350.0,
+        372.0
+      ],
+      [
+        635.0,
+        470.0
+      ],
+      [
+        5.0,
+        470.0
+      ]
+    ],
+    "target_points": [
+      [
+        93.33333333333331,
+        0.0
+      ],
+      [
+        546.6666666666667,
+        0.0
+      ],
+      [
+        546.6666666666667,
+        479.0
+      ],
+      [
+        93.33333333333331,
+        479.0
+      ]
+    ],
+    "dlt_matrix": [
+      [
+        -0.22052351169744605,
+        -0.8782554022303093,
+        385.2794599423923
+      ],
+      [
+        2.648663966038995e-13,
+        -1.4979152189005907,
+        557.2244614309396
+      ],
+      [
+        -9.713718882340678e-15,
+        -0.0027797081306348646,
+        1.0
+      ]
+    ],
+    "opencv_matrix": [
+      [
+        -0.22052356714088714,
+        -0.8782556067432171,
+        385.2795496242191
+      ],
+      [
+        7.161375604511246e-16,
+        -1.4979155142708096,
+        557.224571308741
+      ],
+      [
+        1.3461339652591245e-18,
+        -0.0027797082592215146,
+        1.0
+      ]
+    ],
+    "dlt_reprojection_residual_px": [
+      2.2054525075012382e-10,
+      8.55398486261377e-09,
+      3.1797152515427845e-09,
+      8.266531107567877e-09
+    ],
+    "dlt_reprojection_max_px": 8.55398486261377e-09,
+    "dlt_vs_opencv_projected_point_difference_px": [
+      7.468505695861084e-05,
+      0.0005974879126143825,
+      2.809802215593948e-05,
+      3.5103658247309505e-06
+    ],
+    "ten_point_collinearity_residual_px": [
+      1.2140719879468539e-12,
+      1.5378207821935262e-12,
+      1.4771112294427094e-12,
+      1.1533624351913713e-12,
+      8.296136409434194e-13,
+      5.058648466969927e-13,
+      1.821160524537325e-13,
+      1.4163274179189289e-13,
+      4.653815360340157e-13,
+      7.891303302768364e-13
+    ],
+    "ten_point_collinearity_max_px": 1.5378207821935262e-12,
+    "metric_scale": {
+      "lane_width_m": 1.7,
+      "bev_width_m": 2.4,
+      "bev_length_m": 7.612,
+      "camera_height_reference_m": 0.34,
+      "x_per_pix_m": 0.00375,
+      "y_per_pix_m": 0.015858333333333332,
+      "lane_width_expected_px_in_bev": 453.33333333333337,
+      "five_percent_width_error_m": 0.085,
+      "acceptable_reconstructed_width_m": [
+        1.615,
+        1.785
+      ]
+    },
+    "vanishing_point": {
+      "left_segment": [
+        [
+          5.0,
+          470.0
+        ],
+        [
+          280.0,
+          372.0
+        ]
+      ],
+      "right_segment": [
+        [
+          635.0,
+          470.0
+        ],
+        [
+          350.0,
+          372.0
+        ]
+      ],
+      "left_line": [
+        98.0,
+        275.0,
+        -129740.0
+      ],
+      "right_line": [
+        98.0,
+        -285.0,
+        71720.0
+      ],
+      "vanishing_point": [
+        314.375,
+        359.75
+      ]
+    },
+    "camera_matrix_used_for_simulation": [
+      [
+        570.64,
+        0.0,
+        329.2
+      ],
+      [
+        0.0,
+        570.02,
+        251.58
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "pose_simulations": {
+      "pitch_up_sim": {
+        "angle_deg": 4.0,
+        "vanishing_point_before": [
+          314.375,
+          359.75
+        ],
+        "vanishing_point_after_predicted": [
+          314.5334196948343,
+          318.9957334164788
+        ],
+        "delta_xy": [
+          0.15841969483432194,
+          -40.7542665835212
+        ],
+        "homography": [
+          [
+            1.0,
+            0.04028600953750053,
+            -10.937068933910268
+          ],
+          [
+            0.0,
+            1.0283512746809795,
+            -47.5080350835006
+          ],
+          [
+            0.0,
+            0.00012237548462181206,
+            0.9667768258386688
+          ]
+        ]
+      },
+      "yaw_left_sim": {
+        "angle_deg": 3.0,
+        "vanishing_point_before": [
+          314.375,
+          359.75
+        ],
+        "vanishing_point_after_predicted": [
+          344.2604698397831,
+          359.7511680257568
+        ],
+        "delta_xy": [
+          29.885469839783127,
+          0.0011680257567832086
+        ],
+        "homography": [
+          [
+            0.9684371248373281,
+            0.0,
+            39.80433141523082
+          ],
+          [
+            -0.023073531248422496,
+            1.0,
+            7.25102484053636
+          ],
+          [
+            -9.171448942055208e-05,
+            0.0,
+            1.0288219446718196
+          ]
+        ]
+      }
+    }
+  }
+}
